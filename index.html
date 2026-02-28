@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maaf ya ?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Fredoka+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="float-bg" id="floatBg"></div>
+
+  <!-- Audio -->
+  <div class="audio-control">
+    <button class="audio-btn" id="audioBtn" title="Play/Pause musik">🔇</button>
+  </div>
+  <audio id="bgAudio" src="music.mp3" loop></audio>
+  <audio id="jumpAudio" src="jumpscare.mp3" preload="auto"></audio>
+  <audio id="slideAudio" src="mbg.mp3" preload="auto"></audio>
+
+  <!-- Main card -->
+  <div class="card" id="mainCard">
+
+    <div class="gif-upload-wrap">
+      <div class="gif-wrap" id="gifWrap">
+        <div class="gif-placeholder" id="gifPlaceholder">🐱</div>
+        <img id="gifImg" style="display:none;" alt="gif">
+      </div>
+    </div>
+
+    <h1>Hallo jay jayyy! </h1>
+    <p class="subtitle">gimana kabarnya? <br>maaf ya tiba tiba lenyap</p>
+    <p class="phase-text" id="phaseText">di maapin ga? </p>
+
+    <div class="btn-wrap" id="btnWrap">
+      <button class="btn-no" id="btnNo" onclick="handleNo()">Ga mau</button>
+      <button class="btn-yes locked" id="btnYes" onclick="handleYes()">Iya </button>
+    </div>
+    <p class="lock-hint" id="lockHint">🔒Kamu punya 10x kesempatan</p>
+  </div>
+
+  <!-- HORROR JUMPSCARE -->
+  <div class="horror-overlay" id="horrorOverlay">
+    <div class="horror-inner">
+      <img class="horror-img" src="sawit.jpeg" alt="jumpscare">
+      <div class="horror-text">BLEEEEEE!!!</div>
+    </div>
+  </div>
+
+  <!-- Success screen -->
+  <div class="success-screen" id="successScreen">
+    <div class="success-gif-img" id="successGif">
+      <span style="font-size:5rem;">😻</span>
+    </div>
+    <div class="success-title"> YEAYYY!! </div>
+    <p class="success-msg">Makasiihh <br> jangan pundung yaa dedekkk</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
